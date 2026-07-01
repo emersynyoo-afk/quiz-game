@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Game</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ========================= -->
+<!-- LOGIN -->
+<!-- ========================= -->
+
+<div id="login-screen" class="screen active">
+
+    <div class="card">
+
+        <h1>QUIZ GAME</h1>
+
+        <h2>Login</h2>
+
+        <input
+            type="text"
+            id="username"
+            maxlength="15"
+            placeholder="Enter username"
+        >
+
+        <button id="continueBtn">
+            Continue
+        </button>
+
+        <p>
+            Enter your username to continue
+        </p>
+
+    </div>
+
+</div>
+
+<!-- ========================= -->
+<!-- HOME -->
+<!-- ========================= -->
+
+<div id="home-screen" class="screen">
+
+    <div class="card">
+
+        <h1>QUIZ GAME</h1>
+
+        <h2 id="welcomeText"></h2>
+
+        <h3>Choose Your Difficulty</h3>
+
+        <button class="difficulty" data-difficulty="Easy">
+            Easy
+        </button>
+
+        <button class="difficulty" data-difficulty="Medium">
+            Medium
+        </button>
+
+        <button class="difficulty" data-difficulty="Hard">
+            Hard
+        </button>
+
+    </div>
+
+</div>
+
+<!-- ========================= -->
+<!-- QUIZ -->
+<!-- ========================= -->
+
+<div id="quiz-screen" class="screen">
+
+    <div class="quiz-card">
+
+        <h1>Quiz</h1>
+
+        <div class="topBar">
+
+            <div>
+                Difficulty:
+                <span id="difficultyLabel"></span>
+            </div>
+
+            <div>
+                Score:
+                <span id="scoreLabel">0</span>
+            </div>
+
+            <div>
+                Time Left:
+                <span id="timerLabel">15</span>s
+            </div>
+
+        </div>
+
+        <div id="progress">
+            Question 1 of 10
+        </div>
+
+        <div id="question">
+
+            Question appears here...
+
+        </div>
+
+        <div id="answers">
+
+            <button class="answer"></button>
+            <button class="answer"></button>
+            <button class="answer"></button>
+            <button class="answer"></button>
+
+        </div>
+
+        <div id="feedback"></div>
+
+    </div>
+
+</div>
+
+<!-- ========================= -->
+<!-- RESULT -->
+<!-- ========================= -->
+
+<div id="result-screen" class="screen">
+
+    <div class="card">
+
+        <h1>Quiz Complete!</h1>
+
+        <h2 id="finalScore">
+
+            Score: 0 / 10
+
+        </h2>
+
+        <button id="playAgain">
+
+            Play Again
+
+        </button>
+
+    </div>
+
+</div>
+
+<!-- ========================= -->
+<!-- LOADING -->
+<!-- ========================= -->
+
+<div id="loading-screen" class="screen">
+
+    <div class="card">
+
+        <h2>
+
+            Loading Questions...
+
+        </h2>
+
+    </div>
+
+</div>
+
+<!-- ========================= -->
+<!-- FOOTER -->
+<!-- ========================= -->
+
+<footer>
+
+    Quiz Game © 2026
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
