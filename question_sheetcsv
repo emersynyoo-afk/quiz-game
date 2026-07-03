@@ -1,0 +1,151 @@
+Question #,Difficulty,Topic,Type,Question,Choices,Answer,Points
+1,easy,food,multiple choice,What fruit is known for keeping the doctor away?,"Banana, Apple, Orange, Pear",Apple,1
+2,easy,food,multiple choice,What ingredient makes bread rise?,"Salt, Yeast, Sugar, Butter",Yeast,1
+3,easy,food,multiple choice,What is the main ingredient in French fries?,"Sweet potato, Corn, Potato, Rice",Potato,1
+4,easy,food,multiple choice,Which animal does bacon come from?,"Cow, Pig, Chicken, Sheep",Pig,1
+5,easy,food,multiple choice,What do bees make?,"Syrup, Honey, Jam, Butter",Honey,1
+6,easy,food,multiple choice,What vegetable makes you cry when you cut it?,"Carrot, Onion, Lettuce, Cucumber",Onion,1
+7,easy,food,multiple choice,What is the main ingredient in guacamole?,"Tomato, Avocado, Cucumber, Spinach",Avocado,1
+8,easy,food,multiple choice,Which fruit is yellow and sour?,"Orange, Lime, Lemon, Peach",Lemon,1
+9,easy,food,multiple choice,What is frozen water called?,"Snow, Ice, Steam, Frost",Ice,1
+10,easy,food,multiple choice,What is the main ingredient in popcorn?,"Wheat, Rice, Corn, Oats",Corn,1
+11,easy,sports,multiple choice,How many players are on a soccer team on the field?,"10, 11, 12, 9",11,1
+12,easy,sports,multiple choice,How many players are on the court for one volleyball team?,"5, 6, 7, 8",6,1
+13,easy,sports,multiple choice,What color card sends a soccer player off?,"Yellow, Green, Red, Blue",Red,1
+14,easy,sports,multiple choice,What is the biggest soccer tournament in the world?,"UEFA Champions League, FIFA World Cup, Copa América, Premier League",FIFA World Cup,1
+15,easy,sports,multiple choice,What does VAR stand for?,"Video Assistant Referee, Virtual Action Replay, Video Action Review, Verified Assistant Referee",Video Assistant Referee,1
+16,easy,sports,multiple choice,What is Barcelona's home stadium called?,"Santiago Bernabéu, Camp Nou, Wembley, Old Trafford",Camp Nou,1
+17,easy,sports,multiple choice,Which sport uses a shuttlecock?,"Tennis, Squash, Badminton, Table Tennis",Badminton,1
+18,easy,sports,multiple choice,What is a volleyball serve that lands untouched called?,"Spike, Ace, Block, Dig",Ace,1
+19,easy,sports,multiple choice,What is the maximum number of touches a volleyball team gets before sending the ball over the net?,"2, 3, 4, 5",3,1
+20,easy,sports,multiple choice,Which position is allowed to use their hands in soccer?,"Defender, Midfielder, Goalkeeper, Striker",Goalkeeper,1
+21,easy,movie,multiple choice,"Which movie features the song ""Let It Go""?","Moana, Frozen, Tangled, Encanto",Frozen,1
+22,easy,movie,multiple choice,What is the name of Harry Potter's owl?,"Crookshanks, Hedwig, Scabbers, Errol",Hedwig,1
+23,easy,movie,multiple choice,Which superhero carries a shield?,"Iron Man, Captain America, Thor, Hulk",Captain America,1
+24,easy,movie,multiple choice,What color is Shrek?,"Blue, Green, Brown, Purple",Green,1
+25,easy,movie,multiple choice,What kind of animal is Simba?,"Tiger, Lion, Leopard, Cheetah",Lion,1
+26,easy,movie,multiple choice,What is the name of the snowman in Frozen?,"Sven, Olaf, Kristoff, Marshmallow",Olaf,1
+27,easy,movie,multiple choice,Which movie features talking toys?,"Cars, Toy Story, Up, Monsters, Inc.",Toy Story,1
+28,easy,movie,multiple choice,Who is Lightning McQueen?,"Firefighter, Race car, Airplane, Robot",A race car,1
+29,easy,movie,multiple choice,Which movie features Minions?,"Megamind, Despicable Me, The Secret Life of Pets, Sing",Despicable Me,1
+30,easy,movie,multiple choice,What school does Harry Potter attend?,"Beauxbatons, Hogwarts, Durmstrang, Ilvermorny",Hogwarts,1
+31,easy,math,multiple choice,What is 8 × 7?,"54, 56, 58, 64",56,1
+32,easy,math,multiple choice,What is half of 100?,"25, 50, 75, 100",50,1
+33,easy,math,multiple choice,What is 25 + 17?,"40, 42, 43, 44",42,1
+34,easy,math,multiple choice,What is the square root of 81?,"8, 9, 10, 11",9,1
+35,easy,math,multiple choice,What is 12 × 12?,"124, 142, 144, 146",144,1
+36,easy,math,multiple choice,"If you have 3 apples and get 2 more, how many apples do you have?","4, 5, 6, 7",5,1
+37,easy,math,multiple choice,What is 100 ÷ 4?,"20, 25, 30, 40",25,1
+38,easy,math,multiple choice,"What comes next? 2, 4, 6, 8, ___","9, 10, 11, 12",10,1
+39,easy,math,multiple choice,Which is heavier: 1 kg of feathers or 1 kg of bricks?,"Feathers, Bricks, They weigh the same, It depends",They weigh the same,1
+40,easy,math,multiple choice,"If today is Monday, what day comes after tomorrow?","Tuesday, Wednesday, Thursday, Friday",Wednesday,1
+41,easy,general,multiple choice,"Which movie features the song ""Let It Go""?","Madrid, Paris, Rome, Berlin",Paris,1
+42,easy,general,multiple choice,What is the name of Harry Potter's owl?,"Venus, Mars, Jupiter, Mercury",Mars,1
+43,easy,general,multiple choice,Which superhero carries a shield?,"5, 6, 7, 8",7,1
+44,easy,general,multiple choice,What color is Shrek?,"Carbon Dioxide, Oxygen, Nitrogen, Helium",Oxygen,1
+45,easy,general,multiple choice,What kind of animal is Simba?,"Atlantic Ocean, Indian Ocean, Pacific Ocean, Arctic Ocean",Pacific Ocean,1
+46,easy,general,multiple choice,What is the name of the snowman in Frozen?,"Hydrogen, Water, Oxygen, Salt",Water,1
+47,easy,general,multiple choice,Which movie features talking toys?,"Venus, Mercury, Earth, Mars",Mercury,1
+48,easy,general,multiple choice,Who is Lightning McQueen?,"K2, Mount Everest, Kilimanjaro, Denali",Mount Everest,1
+49,easy,general,multiple choice,Which movie features Minions?,"Mexico, Egypt, Peru, India",Egypt,1
+50,easy,general,multiple choice,What school does Harry Potter attend?,"12, 18, 24, 36",24,1
+51,medium,food,multiple choice,Which country is sushi originally from?,"Japan, China, South Korea, Thailand",Japan,2
+52,medium,food,multiple choice,What is the main ingredient in hummus?,"Lentils, Chickpeas, Black beans, Peas",Chickpeas,2
+53,medium,food,multiple choice,Which cheese is traditionally used on a Margherita pizza?,"Cheddar, Mozzarella, Parmesan, Swiss",Mozzarella,2
+54,medium,food,multiple choice,What spice is the most expensive by weight?,"Saffron, Cinnamon, Paprika, Turmeric",Saffron,2
+55,medium,food,multiple choice,What type of pasta is shaped like small rice grains?,"Penne, Fusilli, Orzo, Spaghetti",Orzo,2
+56,medium,food,multiple choice,Which fruit has varieties called Granny Smith and Fuji?,"Orange, Apple, Pear, Peach",Apple,2
+57,medium,food,multiple choice,What is tofu primarily made from?,"Soybeans, Almonds, Rice, Wheat",Soybeans,2
+58,medium,food,multiple choice,Which vitamin is especially abundant in oranges?,"Vitamin A, Vitamin C, Vitamin D, Vitamin B12",Vitamin C,2
+59,medium,food,multiple choice,Which country is famous for tacos?,"Brazil, Spain, Mexico, Italy",Mexico,2
+60,medium,food,multiple choice,What is the main ingredient in guacamole?,"Tomato, Avocado, Cucumber, Lettuce",Avocado,2
+61,medium,sports,multiple choice,Which country has won the most FIFA World Cups?,"Brazil, Germany, Argentina, Italy",Brazil,2
+62,medium,sports,multiple choice,How long is a standard soccer match (excluding extra time)?,"80 minutes, 90 minutes, 100 minutes, 120 minutes",90 minutes,2
+63,medium,sports,multiple choice,Which famous Barcelona youth academy did Lamine Yamal graduate from?,"La Masia, Camp Nou Academy, Barça Juniors, Catalonia Academy",La Masia,2
+64,medium,sports,multiple choice,Which position usually wears the number 1 jersey in soccer?,"Striker, Goalkeeper, Midfielder, Defender",Goalkeeper,2
+65,medium,sports,multiple choice,What is the maximum number of substitutions allowed in most professional soccer matches?,"3, 4, 5, 6",5,2
+66,medium,sports,multiple choice,Which volleyball position specializes in defense and wears a different-colored jersey?,"Setter, Libero, Outside Hitter, Opposite",Libero,2
+67,medium,sports,multiple choice,Which country invented volleyball?,"Japan, United States, Brazil, Canada",United States,2
+68,medium,sports,multiple choice,Which foot does Lamine Yamal mainly use?,"Football Club, Futbol Club, Fédération Club, Football Champions",Left foot,2
+69,medium,sports,multiple choice,How many sets must a team win in a standard indoor volleyball match?,"2, 3, 4, 5",3,2
+70,medium,sports,multiple choice,Which country hosted the 2022 FIFA World Cup?,"Brazil, Qatar, Russia, South Africa",Qatar,2
+71,medium,movies,multiple choice,Who directed Titanic?,"Steven Spielberg, James Cameron, Christopher Nolan, Peter Jackson",James Cameron,2
+72,medium,movies,multiple choice,Which movie won the first Academy Award for Best Animated Feature?,"Toy Story, Shrek, Finding Nemo, Monsters, Inc.",Shrek,2
+73,medium,movies,multiple choice,What is the name of Iron Man's AI assistant before FRIDAY?,"JARVIS, FRIDAY, EDITH, KAREN",JARVIS,2
+74,medium,movies,multiple choice,What is the name of the camp Percy Jackson attends?,"Camp Jupiter, Camp Half-Blood, Camp Olympus, Camp Athena",Camp Half-Blood,2
+75,medium,movies,multiple choice,Who is Gojo's strongest student in Jujutsu Kaisen?,"Megumi Fushiguro, Yuji Itadori, Yuta Okkotsu, Nobara Kugisaki",Yuji Itadori,2
+76,medium,movies,multiple choice,Which Pixar movie features a robot left alone on Earth?,"Up, WALL-E, Cars, Ratatouille",WALL-E,2
+77,medium,movies,multiple choice,"In Finding Nemo, what type of fish is Nemo?","Goldfish, Clownfish, Angelfish, Tuna",Clownfish,2
+78,medium,movies,multiple choice,What is Batman's secret identity?,"Clark Kent, Bruce Wayne, Tony Stark, Peter Parker",Bruce Wayne,2
+79,medium,movies,multiple choice,Which house at Hogwarts was Harry Potter sorted into?,"Ravenclaw, Hufflepuff, Gryffindor, Slytherin",Gryffindor,2
+80,medium,movies,multiple choice,What color are Gojo Satoru's eyes?,"Blue, Green, Red, Purple",Blue,2
+81,medium,maths,multiple choice,What is 15 × 12?,"Sahara Desert, Antarctica, Gobi Desert, Arabian Desert",180,2
+82,medium,maths,multiple choice,What is 20% of 250?,"Venus, Mercury, Mars, Earth",50,2
+83,medium,maths,multiple choice,"If a train travels 60 km/h for 2.5 hours, how far does it travel?","Toronto, Ottawa, Vancouver, Montreal",150 km,2
+84,medium,maths,multiple choice,What is the square root of 196?,"Gold, Iron, Silver, Copper",14,2
+85,medium,maths,multiple choice,What is 7³?,"India, China, United States, Indonesia",343,2
+86,medium,maths,multiple choice,"If the ratio is 2:3 and the smaller number is 8, what is the larger number?","206, 208, 201, 210",12,2
+87,medium,maths,multiple choice,What is 3/4 as a decimal?,"Pacific Ocean, Atlantic Ocean, Indian Ocean, Arctic Ocean",0.75,2
+88,medium,maths,multiple choice,A rectangle is 8 cm long and 5 cm wide. What is its area?,"Diamond, Quartz, Gold, Titanium",40 cm²,2
+89,medium,maths,multiple choice,"What is the next number? 3, 6, 12, 24, ___","Australia, New Zealand, South Africa, Brazil",48,2
+90,medium,maths,multiple choice,"If you flip two coins, what is the probability of getting two heads?","Yuan, Won, Japanese yen, Baht",25%,2
+91,medium,general,multiple choice,What is the largest desert in the world?,"160, 180, 200, 220",Antarctica,2
+92,medium,general,multiple choice,Which is the smallest planet in our Solar System?,"40, 50, 60, 70",Mercury,2
+93,medium,general,multiple choice,What is the capital city of Canada?,"120 km, 140 km, 150 km, 180 km",Ottawa,2
+94,medium,general,multiple choice,Which element has the chemical symbol Fe?,"12, 13, 14, 15",Iron,2
+95,medium,general,multiple choice,Which country has the largest population in the world (2026)?,"343, 216, 512, 729",India,2
+96,medium,general,multiple choice,How many bones are in the adult human body?,"10, 12, 14, 16",206,2
+97,medium,general,multiple choice,Which ocean is on the east coast of the United States?,"0.5, 0.75, 0.8, 0.9",Atlantic Ocean,2
+98,medium,general,multiple choice,What is the hardest natural substance on Earth?,"35 cm², 40 cm², 45 cm², 48 cm²",Diamond,2
+99,medium,general,multiple choice,Which country is home to the Great Barrier Reef?,"42, 48, 54, 60",Australia,2
+100,medium,general,multiple choice,What is the currency of Japan?,"20%, 25%, 50%, 75%",Japanese yen,2
+101,hard,food,multiple choice,Which country is credited with inventing pizza?,"France, Italy, Greece, United States",Italy,3
+102,hard,food,multiple choice,What is the world's most expensive spice by weight?,"Cinnamon, Saffron, Vanilla, Nutmeg",Saffron,3
+103,hard,food,multiple choice,Which country consumes the most chocolate per person?,"Germany, Switzerland, Belgium, France",Switzerland,3
+104,hard,food,multiple choice,What is the main ingredient in traditional miso?,"Rice, Soybeans, Chickpeas, Lentils",Soybeans,3
+105,hard,food,multiple choice,Which fruit has the scientific name Musa?,"Apple, Banana, Mango, Papaya",Banana,3
+106,hard,food,multiple choice,Which Italian cheese is traditionally used in tiramisu?,"Ricotta, Mascarpone, Mozzarella, Parmesan",Mascarpone,3
+107,hard,food,multiple choice,What type of pastry is used to make baklava?,"Puff pastry, Phyllo pastry, Shortcrust pastry, Choux pastry",Phyllo pastry,3
+108,hard,food,multiple choice,Which vitamin is produced when your skin is exposed to sunlight?,"Vitamin A, Vitamin C, Vitamin D, Vitamin K",Vitamin D,3
+109,hard,food,multiple choice,Which country is the world's largest producer of coffee?,"Colombia, Brazil, Vietnam, Ethiopia",Brazil,3
+110,hard,food,multiple choice,What is the primary ingredient in wasabi (real wasabi)?,"Horseradish, Wasabi rhizome, Ginger, Green onion",Wasabi rhizome,3
+111,hard,sports,multiple choice,Which player has won the most Ballon d'Or awards?,"Cristiano Ronaldo, Lionel Messi, Pelé, Diego Maradona",Lionel Messi,3
+112,hard,sports,multiple choice,Which club did Lamine Yamal make his professional debut for?,"Paris Saint-Germain, FC Barcelona, Valencia CF, Sevilla FC",FC Barcelona,3
+113,hard,sports,multiple choice,What is the name of Lamine Yamal's full youth academy at Barcelona?,"La Masia, Barça Academy, Catalonia Academy, Barça Juniors",La Masia,3
+114,hard,sports,multiple choice,Which country won the FIFA World Cup in 2018?,"Germany, France, Argentina, Croatia",France,3
+115,hard,sports,multiple choice,"In volleyball, what is the official height of the men's net?","2.24 metres, 2.43 metres, 2.50 metres, 2.35 metres",2.43 metres,3
+116,hard,sports,multiple choice,"Which player is nicknamed ""CR7""?","Neymar, Kylian Mbappé, Cristiano Ronaldo, Luka Modrić",Cristiano Ronaldo,3
+117,hard,sports,multiple choice,What is the maximum number of players on a volleyball roster at the Olympics?,"10, 12, 14, 16",12,3
+118,hard,sports,multiple choice,Which club has won the most UEFA Champions League titles?,"Real Madrid, AC Milan, FC Barcelona, Bayern Munich",Real Madrid,3
+119,hard,sports,multiple choice,What does FC stand for in FC Barcelona?,"Football Club, Futbol Club, Fédération Club, Football Champions",Football Club,3
+120,hard,sports,multiple choice,Which country invented basketball?,"Canada, United States, England, Australia",United States,3
+121,hard,movies,multiple choice,Who wrote the Percy Jackson book series?,"J.K. Rowling, Rick Riordan, Suzanne Collins, C.S. Lewis",Rick Riordan,3
+122,hard,movies,multiple choice,What is Gojo Satoru's Cursed Technique called?,"Limitless, Six Eyes, Unlimited Void, Hollow Purple",Limitless,3
+123,hard,movies,multiple choice,Which Greek god is Percy Jackson's father?,"Zeus, Poseidon, Hades, Ares",Poseidon,3
+124,hard,movies,multiple choice,What is the name of Gojo's signature Domain Expansion?,"Malevolent Shrine, Unlimited Void, Chimera Shadow Garden, Self-Embodiment of Perfection",Unlimited Void,3
+125,hard,movies,multiple choice,Which Infinity Stone does Vision have?,"Reality Stone, Mind Stone, Time Stone, Space Stone",Mind Stone,3
+126,hard,movies,multiple choice,Which movie won Best Picture at the 2020 Academy Awards?,"1917, Parasite, Joker, Ford v Ferrari",Parasite,3
+127,hard,movies,multiple choice,What is the name of Harry Potter's godfather?,"Remus Lupin, Sirius Black, Albus Dumbledore, Severus Snape",Sirius Black,3
+128,hard,movies,multiple choice,What is the name of the kingdom in Frozen?,"Arendelle, Corona, Atlantica, DunBroch",Arendelle,3
+129,hard,movies,multiple choice,Which actor played Iron Man?,"Chris Evans, Robert Downey Jr., Tom Holland, Chris Hemsworth",Robert Downey Jr.,3
+130,hard,movies,multiple choice,"In Jujutsu Kaisen, which finger did Yuji eat first?","Mahito's finger, Sukuna's finger, Gojo's finger, Choso's finger",Sukuna's finger,3
+131,hard,maths,multiple choice,What is 152152?,"215, 225, 235, 245",225,3
+132,hard,maths,multiple choice,What is the cube root of 512?,"6, 8, 10, 12",8,3
+133,hard,maths,multiple choice,"If a car travels 80 km/h for 3.5 hours, how far does it travel?","240 km, 260 km, 280 km, 300 km",280 km,3
+134,hard,maths,multiple choice,Solve: 7(8−3)7(8−3).,"30, 35, 40, 45",35,3
+135,hard,maths,multiple choice,What is 35% of 400?,"120, 140, 160, 180",140,3
+136,hard,maths,multiple choice,A triangle's angles add up to how many degrees?,"90, 180, 270, 360",180,3
+137,hard,maths,multiple choice,"What is the next number? 2, 6, 12, 20, 30, ___","40, 42, 44, 46",42,3
+138,hard,maths,multiple choice,"If x+9=21x+9=21, what is xx?","10, 12, 14, 16",12,3
+139,hard,maths,multiple choice,What is 18×1418×14?,"242, 252, 262, 272",252,3
+140,hard,maths,multiple choice,What is the value of π rounded to two decimal places?,"3.12, 3.14, 3.16, 3.18",3.14,3
+141,hard,general,multiple choice,What is the capital of New Zealand?,"Auckland, Wellington, Christchurch, Hamilton",Wellington,3
+142,hard,general,multiple choice,Which element has the atomic number 79?,"Silver, Gold, Copper, Platinum",Gold,3
+143,hard,general,multiple choice,Which is the longest river in the world?,"Amazon, Nile, Yangtze, Mississippi",Nile,3
+144,hard,general,multiple choice,Who painted the Mona Lisa?,"Vincent van Gogh, Pablo Picasso, Leonardo da Vinci, Claude Monet",Leonardo da Vinci,3
+145,hard,general,multiple choice,Which planet has the most moons?,"Jupiter, Saturn, Uranus, Neptune",Saturn,3
+146,hard,general,multiple choice,What is the largest island in the world?,"Madagascar, Greenland, Borneo, New Guinea",Greenland,3
+147,hard,general,multiple choice,Which language has the most native speakers?,"English, Mandarin Chinese, Spanish, Hindi",Mandarin Chinese,3
+148,hard,general,multiple choice,What is the chemical symbol for silver?,"Au, Ag, Al, Ar",Ag,3
+149,hard,general,multiple choice,Which country has the most time zones?,"Russia, United States, France, Australia",France,3
+150,hard,general,multiple choice,In which year did humans first land on the Moon?,"1965, 1967, 1969, 1971",1969,3

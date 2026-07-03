@@ -82,6 +82,26 @@ const builtInQuestions = [
     },
     {
         number: "3",
+        difficulty: "Easy",
+        topic: "General",
+        type: "Multiple Choice",
+        question: "How many days are in a week?",
+        choices: ["5", "6", "7", "8"],
+        answer: "7",
+        points: 10
+    },
+    {
+        number: "4",
+        difficulty: "Easy",
+        topic: "Geography",
+        type: "Multiple Choice",
+        question: "What is the capital of France?",
+        choices: ["Berlin", "Paris", "Rome", "Madrid"],
+        answer: "Paris",
+        points: 10
+    },
+    {
+        number: "5",
         difficulty: "Medium",
         topic: "History",
         type: "Multiple Choice",
@@ -91,7 +111,7 @@ const builtInQuestions = [
         points: 15
     },
     {
-        number: "4",
+        number: "6",
         difficulty: "Medium",
         topic: "General",
         type: "Multiple Choice",
@@ -101,23 +121,43 @@ const builtInQuestions = [
         points: 15
     },
     {
-        number: "5",
-        difficulty: "Hard",
+        number: "7",
+        difficulty: "Medium",
         topic: "Science",
         type: "Multiple Choice",
-        question: "What gas do plants absorb from the atmosphere?",
+        question: "What gas do plants need for photosynthesis?",
         choices: ["Oxygen", "Nitrogen", "Carbon Dioxide", "Hydrogen"],
         answer: "Carbon Dioxide",
-        points: 20
+        points: 15
     },
     {
-        number: "6",
+        number: "8",
         difficulty: "Hard",
         topic: "Math",
         type: "Multiple Choice",
         question: "What is 12 ÷ 3?",
         choices: ["2", "3", "4", "6"],
         answer: "4",
+        points: 20
+    },
+    {
+        number: "9",
+        difficulty: "Hard",
+        topic: "History",
+        type: "Multiple Choice",
+        question: "In which year did World War II end?",
+        choices: ["1943", "1945", "1947", "1950"],
+        answer: "1945",
+        points: 20
+    },
+    {
+        number: "10",
+        difficulty: "Hard",
+        topic: "Science",
+        type: "Multiple Choice",
+        question: "What is the chemical symbol for water?",
+        choices: ["O2", "H2O", "CO2", "NaCl"],
+        answer: "H2O",
         points: 20
     }
 ];
@@ -257,13 +297,22 @@ function loadQuestions(){
 
         questions = builtInQuestions.map(question => ({ ...question }));
 
-        currentQuestions =
-            questions.filter(question =>
+        const matchingQuestions = questions.filter(question =>
 
-                question.difficulty.toLowerCase() ===
-                selectedDifficulty.toLowerCase()
+            question.difficulty.toLowerCase() ===
+            selectedDifficulty.toLowerCase()
 
-            );
+        );
+
+        const otherQuestions = questions.filter(question =>
+
+            question.difficulty.toLowerCase() !==
+            selectedDifficulty.toLowerCase()
+
+        );
+
+        currentQuestions = [...matchingQuestions, ...otherQuestions]
+            .slice(0, 10);
 
         shuffle(currentQuestions);
 
